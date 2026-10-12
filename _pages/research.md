@@ -56,7 +56,7 @@ I completed my PhD at Université de Saint-Etienne under the supervison of <a hr
 
 External Reviewer: EuroCrypt 2024, EuroCrypt 2025, TCHES 2026
 
-Artifact PC member: TCHES 2026
+Artifact evaluator: TCHES 2026
 
 ## Talks / Posters
 
