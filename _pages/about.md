@@ -11,4 +11,4 @@ I am a cryptography engineer at Secure-IC since November 2025, where I work on t
 
 Before that, I was a doctoral researcher at Université de Saint-Étienne (2023-2025), and cryptography engineer at CryptoExperts (2021-2022).
 
-Curriculum vitae: [pdf](/assets/docs/cv-en.pdf)
+<!-- Curriculum vitae: [pdf](/assets/docs/cv-en.pdf) -->
